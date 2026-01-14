@@ -1,0 +1,28 @@
+/* App.css — neutral defaults for VIC Planning Assistant
+   (Removes Vite template styles that conflict with app layout)
+*/
+
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+/* Optional: sensible defaults for form elements */
+input,
+textarea,
+select,
+button {
+  font: inherit;
+}
+
+textarea {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+input {
+  box-sizing: border-box;
+}
+
